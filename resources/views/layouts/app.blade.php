@@ -6,7 +6,7 @@
     <title>@yield('title', 'Duplicate Lead Detector') | Abdallah Elhasany</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Work+Sans:wght@400;500;600;700&display=swap">
     @vite('resources/css/app.css')
 </head>
 <body>
