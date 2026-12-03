@@ -32,3 +32,4 @@ Thumbs.db
 /storage/framework/cache/data/*
 /storage/framework/sessions/*
 /storage/framework/views/*
+.vercel
