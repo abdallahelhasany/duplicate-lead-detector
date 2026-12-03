@@ -166,8 +166,6 @@ dl.fields dd { margin: 0; word-break: break-word; }
     main { padding: 24px 16px 40px; }
     .filters { flex-wrap: wrap; }
     .filters input, .filters select { min-width: 0; flex: 1 1 140px; }
-    table { display: block; overflow-x: auto; }
-    td, th, code { overflow-wrap: anywhere; }
     dl.fields { grid-template-columns: 1fr; }
     .btn, button { min-height: 40px; }
 }
